@@ -1,4 +1,16 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## AI Data Analysis Tool (ADmyBRAND Insights)
+An AI-driven analytics application that allows users to upload unstructured text or structured tabular data files and instantly receive intelligent, actionable insights. Built with Next.js (App Router) on the frontend, this tool handles seamless client-side validation, secure multi-part file uploads, and state persistence to deliver a fast, responsive user dashboard.
+
+## 🚀 Key Features
+Multi-Format File Support: Native client-side parsing and handling for .csv, .xlsx, .xls, and .txt formats.
+
+Smart Size & Type Validation: Strict validation architecture preventing unsupported uploads or files exceeding 5MB before reaching network resources.
+
+Real-time Processing Feedback: Dynamic loading states and robust error handling displaying concrete API-driven details if parsing fails.
+
+Persistent Analytical State: Leverages React Context API alongside browser sessionStorage to ensure generated insights persist perfectly across layout navigation.
+
+Modern Interactive UI: Sleek user interface crafted using Tailwind CSS featuring seamless hover states, interactive drag-and-drop zones, and accessible indicators via Lucide React.
 
 ## Getting Started
 
